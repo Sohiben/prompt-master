@@ -1,0 +1,10 @@
+# written by Claude Code for the editor; regenerated on load
+.claude-plugin/types/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
+*.swp
